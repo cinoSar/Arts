@@ -21,8 +21,22 @@ Hanshiro shows the assembly the 3 disgraced samurai topknots that were neatly la
 ***
 
 # I miei pensieri e recensione
+Il film è curioso, anche se temo di averlo capito fino in fondo. Devono esistere aspetti della cultura giapponese che mi siano oscuri e perciò incomprensibili. 
+In ogni caso, il protagonista, Hanshiro, sembra un uomo progressista del 21esimo secolo a cui abbiano insegnato a tirare di scherma e gli abbiano dato da vestire un kimono. Innanzitutto, è un padre single di una bambina. Single, però, perché vedovo; infatti, si capisce chiaramente che amava teneramente la propria defunta moglie e, ora, ama teneramente la propria figlia. E questo nonostante sia un samurai veterano del periodo Sengoku (Sengoku Jidai). 
 
+Nel corso del film, infatti, viene spesso rimarcata la differenza fra i samurai (o ronin) più anziani e quelli giovani, dettata soprattutto dalla partecipazione dei primi alla grande battaglia di Sekigahara (che ha, di fatto, messo fine al periodo Sengoku e iniziato lo shogunato Tokugawa, caratterizzato da una lunga pace) e la mancanza di esperienza di vero combattimento dei secondi. 
 
+Sia chiaro, è possibile che siano esistiti veterani di guerra cresciuti nel rispetto del Bushido che fossero capaci di amare teneramente (per i nostri moderni standard) la propria figlia. In questo caso, però, credo che Hanshiro serva soprattutto come contrasto evidente rispetto ai valori di quell'epoca. 
+La storia si sviluppa quando successivamente adotta l'orfano di un suo caro amico. Nello stesso periodo, il clan per cui "lavorava" cade in disgrazia e lui da samurai diventa improvvisamente un povero ronin.
+Nonostante le difficoltà connesse alla sua perdita di status, si vede come tutti si adeguino piuttosto felicemente alla nuova vita. Hanshiro comincia a costruire e vendere ombrelli, il figlioccio lavora come insegnante nella scuola del tempio della città di Edo (Tokyo) dove si sono trasferiti e la figlia, ovviamente, bada alla casa. 
+
+L'ulteriore sviluppo della storia si ha quando Hanshiro chiede al figlioccio di sposarne la figlia. Questo perché, a parole del protagonista stesso, quello che conta è il sentimento, non tanto i soldi che il futuro marito potrà provvedere. E perciò si sposano, con somma gioia di tutte le parti coinvolte, nonostante le ristrettezze. Da lì nasce un bambino e le cose cominciano ad andare male: la moglie / figlia si ammala e, con lei, anche la figlia / nipote. Questo getta nell'angoscia i due uomini di casa.
+
+Saltando alcune parti del film e andando al sodo, il marito vende qualunque cosa per far curare la moglie e la figlia, comprese le proprie spade: disonore gravissimo per un samurai. Ma, in fondo, lo fa perché disperato per essersi ritrovato di fronte ad una scelta impossibile, sacrificare il proprio onore o la propria famiglia? Sceglie, ovviamente, di sacrificare il proprio onore e, quando il medico chiederà una cifra vergognosa per curare la moglie e la figlia, deciderà di sprofondare ancora di più nel disonore cercando di guadagnare i soldi necessari fingendo di voler fare Seppuku (il suicidio rituale). Questo perché aveva sentito di mirabolanti storie sul fatto che l'avrebbero convinto a non farlo, salvandolo, e magari l'avrebbero preso a servizio e via dicendo. Purtroppo, gli va male e viene prima svergognato e poi costretto a compiere il suicidio con la spada di bambù.
+
+Questo scatena l'ira incontenibile di Hanshiro che nell'arco di un pomeriggio si ritrova con la famiglia sterminata. La figlia, infatti, dopo aver saputo della morte del marito e averne visto il cadavere, si suicida a sua volta con la stessa spada di bambù. 
+
+Dato questo epilogo drammatico delle sventure di questa famiglia, Hanshiro decide ottenere una vendetta morale nei confronti di coloro che non hanno avuto pietà del genero.
 ***
 
 # Citazioni preferite

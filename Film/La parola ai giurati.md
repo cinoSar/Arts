@@ -20,6 +20,9 @@ All'inizio il raggiungimento dell'unanimità sembra semplice: per votazione espl
 # I miei pensieri e recensione
 
 L'ho visto parecchio tempo fa, non ricordo quando. Devo rivederlo e aggiornare questa parte della nota. Ricordo solo, distintamente, quanto mi sia piaciuto tutto. Dai personaggi, di cui si sa così poco e che però sono così interessanti anche se con pochi accenni. Henry Fonda. La ricostruzione dei fatti che, anche senza vedere mai la scena del crimine o le indagini, ti permette di visualizzare il dipanarsi degli eventi. L'avevo trovato brillante, anche nella sua versione più recente, degli anni '90, credo. Con James Gandolfini. 
+
+Ho rivisto questa versione e confermo il mio parere. Resta uno dei miei film preferiti, anche se devo ammettere che ad un certo punto, forse, le posizioni e i personaggi diventano un po' didascalici, specificamente,
+
 ***
 
 # Citazioni preferite
